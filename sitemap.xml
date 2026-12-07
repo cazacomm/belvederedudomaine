@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://belvedere65.com/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -123,6 +123,12 @@
   <url>
     <loc>https://belvedere65.com/blog/hebergement-place-solution-pratique-evenements-tournay/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://belvedere65.com/blog/reception-interieur-exterieur-criteres-choix-tournay/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
